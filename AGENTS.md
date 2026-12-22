@@ -2,10 +2,10 @@
 
 ## Commands
 
-### Pre-commit (auto on commit)
+### prek (auto on commit)
 
 ```bash
-pre-commit run --all-files    # manually trigger all hooks at once
+prek run --all-files    # manually trigger all hooks at once
 ```
 
 Hooks configured: `cargo fmt --check`, `cargo clippy --all-targets --quiet`, `cargo doc --no-deps --quiet`.
